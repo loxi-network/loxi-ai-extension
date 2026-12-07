@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Loxi AI",
+  "version": "1.0.0",
+  "description": "Integración local privada. Requiere un host Loxi autorizado.",
+  "permissions": [],
+  "host_permissions": [],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Loxi AI"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'; connect-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'"
+  }
+}
